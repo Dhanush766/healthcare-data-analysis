@@ -1,0 +1,11 @@
+Raw shape: (5060, 15)
+Removed 60 duplicate rows
+Standardised text columns (trim + proper case)
+Found 74 impossible age values -> set to NaN
+Imputed 224 missing ages with median
+Found 50 negative billing amounts -> set to NaN
+Imputed 150 missing bills with median per condition
+Filled 75 missing insurance providers with 'Unknown'
+Dropped 12 rows with discharge before admission
+Clean shape: (4988, 21)
+Remaining nulls: 0
